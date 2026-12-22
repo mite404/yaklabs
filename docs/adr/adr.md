@@ -2890,3 +2890,10 @@ review. Normal CI skips these paid network samples. Passing mechanical checks do
 semantic safety; inspect the recorded sentences. One initial sample invented a CSAT-chart-to-table
 replacement, motivating an explicit instruction to omit unnamed chart identities and ambiguous
 relationships. Live samples can fail to produce an accepted summary and are not guarantees.
+
+## ADR-168 - Set thread titles in Inter, like the cards
+
+2026-12-22 - Accepted. Amends ADR-033.
+A thread's title is set exactly as the titles on the cards inside it: Inter, 15px, weight 550. The
+serif there was a mistake (Ethan): one surface carried two title faces. The title keeps its 25.5px
+line, so the bar keeps its height. Newsreader stays for page headlines and the wordmark.

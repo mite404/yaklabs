@@ -274,19 +274,17 @@
   display: flex;
   flex-shrink: 0;
   margin: 0 calc(var(--leading-gap) - 8px) 0 calc(var(--leading-space) - var(--thread-gutter));
-  /* Centred on the title's capitals, from their top to the baseline, rather than on its line
-     box, which the serif's deep descent pulls 2px low (measured at 17px, the title's size). */
-  translate: 0 -2px;
 }
-/* The thread title is a display moment: brand serif (Newsreader). It keeps its own width, so a
+/* The thread title is set exactly as a card's title is (ADR-168), on a 25.5px
+   line that keeps the bar's height. It keeps its own width, so a
    lane's bar stays free around it to lift the lane by (ADR-089), and shrinks when crowded. */
 .thread-header h2 {
   min-width: 0;
   margin: 0;
-  font-family: var(--font-display);
-  font-size: 17px;
-  font-weight: 500;
-  letter-spacing: 0;
+  font-size: 15px;
+  font-weight: 550;
+  line-height: 25.5px;
+  letter-spacing: -0.2px;
 }
 /* A title that can be renamed (ADR-089) reads exactly like one that cannot until the pointer
    rests on it; then the text cursor alone says it is a field waiting to open (Ethan), with no
@@ -326,10 +324,8 @@
   border-radius: 0;
   background: transparent;
   color: var(--ink);
-  font-family: var(--font-display);
-  font-size: 17px;
-  font-weight: 500;
-  line-height: inherit;
+  font: 550 15px/25.5px var(--font-text);
+  letter-spacing: -0.2px;
   outline: none;
 }
 
