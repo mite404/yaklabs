@@ -36,7 +36,7 @@ Judge a tinted neutral at the size it will be used, never on a swatch.
 ### 3. Use the tinted ink only for display text
 
 Apply a more visibly tinted ink (olive-leaning, e.g. `#22251e`) only to display text: Newsreader
-headlines and thread titles, where the tint can actually be seen.
+headlines, where the tint can actually be seen.
 Keep the site's declared ink (`#252524`) and body grey (`#4a4a47`) for UI and body text, where extra
 tint is invisible but can muddy contrast.
 This mirrors the site itself: the headline reads green-black, the button reads black.
@@ -75,9 +75,11 @@ remembered separately for each signed-in account in this browser. It is not sync
 The expanded override applies only while the project guide is visible; deep links retain the saved
 drawer choice, and advancing or dismissing the guide restores it.
 On desktop the guide sits at the right with a `--space * 2` inset. Below the 768px sidebar
-breakpoint the project guide sits at the bottom with a `--space / 2` inset and padding, `--space / 3`
-gaps, and a `--space * 5 / 6` heading. Unrelated drawer navigation and the redundant introductory
-sentence are hidden for this step, leaving both outlined projects visible above it (**derived**).
+breakpoint the project guide sits at the bottom with a `--space / 2` inset and padding,
+`--space / 3` gaps, and a `--space * 5 / 6` heading.
+Unrelated drawer navigation and the redundant
+introductory sentence are hidden for this step, leaving both outlined projects visible above it
+(**derived**).
 
 ### The site's contrast pattern: two inks, two lines
 
@@ -101,9 +103,8 @@ colours that looked fine failed on measurement, most of them on the `#8a8a85` ho
 
 ### 7. Newsreader for display, Inter for everything else
 
-Newsreader (serif, optical sizing) is for display moments: page headlines, the wordmark, thread
-titles.
-Inter (sans, optical sizing) is for interface and body text.
+Newsreader (serif, optical sizing) is for display moments: page headlines and the wordmark.
+Inter (sans, optical sizing) is for interface and body text, thread titles included (ADR-168).
 Both are bundled locally (SIL Open Font License) so they render offline in the desktop app.
 
 ## Buttons
